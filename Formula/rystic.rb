@@ -10,23 +10,23 @@ class Rystic < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.97/rystic_0.0.97_darwin_arm64.tar.gz"
-      sha256 "477795500b9b6dff99afab6f3e1a386d84d018470975c762dd8e23b8dace278c"
+      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.149/rystic_0.0.149_darwin_arm64.tar.gz"
+      sha256 "4a586a12edbd56b69f90a6ef3c7692ebe7ee6f057122a77f05cbc9c287430733"
     end
     on_intel do
-      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.97/rystic_0.0.97_darwin_amd64.tar.gz"
-      sha256 "d5ab1c83550be93a3580818bccf1ea361187d6a580cfe30a632829bb77b8ca8e"
+      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.149/rystic_0.0.149_darwin_amd64.tar.gz"
+      sha256 "8c2ec3702312f399dc14d299d319476513f10023d5af11c2fdd4860a1979ebd0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.97/rystic_0.0.97_linux_arm64.tar.gz"
-      sha256 "460d5da455eeb60a8b28ccffb189f7b66523f50159d5f8ca29f2ae645c4ebc00"
+      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.149/rystic_0.0.149_linux_arm64.tar.gz"
+      sha256 "50b638050dd927ba26710a4c5cd54fe4a3372c71d6dc6335c2a8bb2a07518c55"
     end
     on_intel do
-      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.97/rystic_0.0.97_linux_amd64.tar.gz"
-      sha256 "db37479c2a0a2aad0ff9c2886bad8338a91e637f81ff0e4de7cba884b6195e5e"
+      url "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.149/rystic_0.0.149_linux_amd64.tar.gz"
+      sha256 "5e536bb802742b399380b07a5bcf388e085871cbb526f8298027cd10e2e05c1e"
     end
   end
 
